@@ -1,15 +1,16 @@
-<div align="center">
+## Adriane A. Frane
 
-<img src="./banner (1).svg" alt="Adriane Frane - Software Engineer | AI Engineer" width="100%" />
+**Software Engineer** — Philippines
 
-<br/><br/>
+I build fast, scalable web applications and ship AI features into them. Typed React and Next.js on the front, Node and .NET services with relational data behind them.
 
-<a href="https://adriane-dev.vercel.app/home"><img src="./btn-portfolio.svg" alt="Portfolio" height="44" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/adriane-frane-9b80b8285/"><img src="./btn-linkedin.svg" alt="LinkedIn" height="44" /></a>&nbsp;&nbsp;
-<a href="https://github.com/Adenggggg"><img src="./btn-github.svg" alt="GitHub" height="44" /></a>
+### Stack
 
-<br/><br/>
+- **Frontend** — TypeScript, React, Next.js, Tailwind CSS
+- **Backend** — Node.js, .NET, PHP
+- **Data** — PostgreSQL, MySQL, Prisma
+- **Tooling** — Git, pnpm, Vercel, Figma
 
-<img src="./stack.svg" alt="Tech stack" width="100%" />
+### Links
 
-</div>
+[Portfolio](https://adriane-dev.vercel.app/home) · [LinkedIn](https://www.linkedin.com/in/adriane-frane-9b80b8285/)
